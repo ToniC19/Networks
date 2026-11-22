@@ -1,0 +1,158 @@
+ASBR1
+ASBR1#show ip route bgp
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override, p - overrides from PfR
+
+Gateway of last resort is not set
+
+B     192.168.0.0/24 [20/0] via 2.2.2.2, 00:07:40
+B     192.168.1.0/24 [20/0] via 2.2.2.2, 00:07:40
+B     192.168.2.0/24 [20/0] via 2.2.2.2, 00:07:40
+B     192.168.3.0/24 [20/0] via 2.2.2.2, 00:07:40
+B     192.168.4.0/24 [20/0] via 2.2.2.2, 00:07:40
+
+ASBR2
+ASBR2#show ip route bgp
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override, p - overrides from PfR
+
+Gateway of last resort is not set
+
+      172.17.0.0/24 is subnetted, 1 subnets
+B        172.17.0.0 [20/0] via 1.1.1.1, 00:08:58
+      172.18.0.0/24 is subnetted, 1 subnets
+B        172.18.0.0 [20/0] via 1.1.1.1, 00:08:58
+B     192.168.0.0/24 [20/0] via 6.6.6.6, 00:21:33
+B     192.168.1.0/24 [20/0] via 6.6.6.6, 00:21:33
+B     192.168.2.0/24 [20/0] via 5.5.5.5, 00:21:33
+B     192.168.3.0/24 [20/0] via 5.5.5.5, 00:21:33
+B     192.168.4.0/24 [20/0] via 5.5.5.5, 00:21:33
+
+ASBR3
+ASBR3#show ip route bgp
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override, p - overrides from PfR
+
+Gateway of last resort is not set
+
+      172.17.0.0/24 is subnetted, 1 subnets
+B        172.17.0.0 [20/0] via 1.1.1.1, 00:21:57
+      172.18.0.0/24 is subnetted, 1 subnets
+B        172.18.0.0 [20/0] via 1.1.1.1, 00:21:57
+B     192.168.0.0/24 [20/0] via 1.1.1.1, 00:09:15
+B     192.168.1.0/24 [20/0] via 1.1.1.1, 00:09:15
+B     192.168.2.0/24 [200/0] via 7.7.7.7, 00:21:57
+B     192.168.3.0/24 [200/0] via 7.7.7.7, 00:21:57
+B     192.168.4.0/24 [200/0] via 7.7.7.7, 00:21:57
+
+ASBR4
+ASBR4#show ip route bgp
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override, p - overrides from PfR
+
+Gateway of last resort is not set
+
+      172.17.0.0/24 is subnetted, 1 subnets
+B        172.17.0.0 [200/0] via 1.1.1.1, 00:22:13
+      172.18.0.0/24 is subnetted, 1 subnets
+B        172.18.0.0 [200/0] via 1.1.1.1, 00:22:13
+B     192.168.0.0/24 [200/0] via 1.1.1.1, 00:09:30
+B     192.168.1.0/24 [200/0] via 1.1.1.1, 00:09:30
+B     192.168.2.0/24 [200/0] via 7.7.7.7, 00:22:13
+B     192.168.3.0/24 [200/0] via 7.7.7.7, 00:22:13
+B     192.168.4.0/24 [200/0] via 7.7.7.7, 00:22:13
+
+ASBR5
+ASBR5#show ip route bgp 
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override, p - overrides from PfR
+
+Gateway of last resort is not set
+
+      172.17.0.0/24 is subnetted, 1 subnets
+B        172.17.0.0 [20/0] via 4.4.4.4, 00:22:50
+      172.18.0.0/24 is subnetted, 1 subnets
+B        172.18.0.0 [20/0] via 4.4.4.4, 00:22:50
+B     192.168.0.0/24 [20/0] via 6.6.6.6, 00:22:49
+B     192.168.1.0/24 [20/0] via 6.6.6.6, 00:22:49
+B     192.168.2.0/24 [20/0] via 4.4.4.4, 00:22:50
+B     192.168.3.0/24 [20/0] via 4.4.4.4, 00:22:50
+B     192.168.4.0/24 [20/0] via 4.4.4.4, 00:22:50
+
+R1
+R1#show ip route bgp
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override, p - overrides from PfR
+
+Gateway of last resort is not set
+
+      172.17.0.0/24 is subnetted, 1 subnets
+B        172.17.0.0 [20/0] via 2.2.2.2, 00:12:32
+      172.18.0.0/24 is subnetted, 1 subnets
+B        172.18.0.0 [20/0] via 2.2.2.2, 00:12:32
+B     192.168.2.0/24 [20/0] via 5.5.5.5, 00:25:12
+B     192.168.3.0/24 [20/0] via 5.5.5.5, 00:25:12
+B     192.168.4.0/24 [20/0] via 5.5.5.5, 00:25:12
+
+R2
+R2#show ip route bgp
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override, p - overrides from PfR
+
+Gateway of last resort is not set
+
+      172.17.0.0/24 is subnetted, 1 subnets
+B        172.17.0.0 [200/0] via 1.1.1.1, 00:25:43
+      172.18.0.0/24 is subnetted, 1 subnets
+B        172.18.0.0 [200/0] via 1.1.1.1, 00:25:43
+B     192.168.0.0/24 [200/0] via 1.1.1.1, 00:13:01
+B     192.168.1.0/24 [200/0] via 1.1.1.1, 00:13:01

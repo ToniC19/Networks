@@ -1,0 +1,171 @@
+VPC1 TO VPC11
+VPC1> ping 172.17.0.1
+
+84 bytes from 172.17.0.1 icmp_seq=1 ttl=59 time=9.951 ms
+84 bytes from 172.17.0.1 icmp_seq=2 ttl=59 time=3.510 ms
+84 bytes from 172.17.0.1 icmp_seq=3 ttl=59 time=3.042 ms
+84 bytes from 172.17.0.1 icmp_seq=4 ttl=59 time=4.549 ms
+84 bytes from 172.17.0.1 icmp_seq=5 ttl=59 time=3.675 ms
+
+VPC1 TO VPC12
+VPC1> ping 172.18.0.1
+
+84 bytes from 172.18.0.1 icmp_seq=1 ttl=59 time=6.618 ms
+84 bytes from 172.18.0.1 icmp_seq=2 ttl=59 time=2.830 ms
+84 bytes from 172.18.0.1 icmp_seq=3 ttl=59 time=3.947 ms
+84 bytes from 172.18.0.1 icmp_seq=4 ttl=59 time=5.939 ms
+84 bytes from 172.18.0.1 icmp_seq=5 ttl=59 time=2.189 ms
+
+VPC2 TO VPC11
+VPC2> ping 172.17.0.1
+
+84 bytes from 172.17.0.1 icmp_seq=1 ttl=59 time=3.482 ms
+84 bytes from 172.17.0.1 icmp_seq=2 ttl=59 time=2.932 ms
+84 bytes from 172.17.0.1 icmp_seq=3 ttl=59 time=2.039 ms
+84 bytes from 172.17.0.1 icmp_seq=4 ttl=59 time=4.958 ms
+84 bytes from 172.17.0.1 icmp_seq=5 ttl=59 time=4.049 ms
+
+VPC2 TO VPC12
+VPC2> ping 172.18.0.1
+
+84 bytes from 172.18.0.1 icmp_seq=1 ttl=59 time=4.292 ms
+84 bytes from 172.18.0.1 icmp_seq=2 ttl=59 time=4.075 ms
+84 bytes from 172.18.0.1 icmp_seq=3 ttl=59 time=3.929 ms
+84 bytes from 172.18.0.1 icmp_seq=4 ttl=59 time=3.130 ms
+84 bytes from 172.18.0.1 icmp_seq=5 ttl=59 time=5.553 ms
+
+VPC11 TO VPC1
+VPC11> ping 192.168.0.1
+
+84 bytes from 192.168.0.1 icmp_seq=1 ttl=59 time=4.229 ms
+84 bytes from 192.168.0.1 icmp_seq=2 ttl=59 time=4.622 ms
+84 bytes from 192.168.0.1 icmp_seq=3 ttl=59 time=3.293 ms
+84 bytes from 192.168.0.1 icmp_seq=4 ttl=59 time=2.351 ms
+84 bytes from 192.168.0.1 icmp_seq=5 ttl=59 time=3.029 ms
+
+VPC11 TO VPC2
+VPC11> ping 192.168.1.1
+
+84 bytes from 192.168.1.1 icmp_seq=1 ttl=59 time=3.741 ms
+84 bytes from 192.168.1.1 icmp_seq=2 ttl=59 time=3.092 ms
+84 bytes from 192.168.1.1 icmp_seq=3 ttl=59 time=2.353 ms
+84 bytes from 192.168.1.1 icmp_seq=4 ttl=59 time=4.232 ms
+84 bytes from 192.168.1.1 icmp_seq=5 ttl=59 time=2.709 ms
+
+VPC12 TO VPC1
+VPC12> ping 192.168.0.1
+
+84 bytes from 192.168.0.1 icmp_seq=1 ttl=59 time=5.110 ms
+84 bytes from 192.168.0.1 icmp_seq=2 ttl=59 time=3.962 ms
+84 bytes from 192.168.0.1 icmp_seq=3 ttl=59 time=2.505 ms
+84 bytes from 192.168.0.1 icmp_seq=4 ttl=59 time=2.868 ms
+84 bytes from 192.168.0.1 icmp_seq=5 ttl=59 time=5.150 ms
+
+VPC12 TO VPC2
+VPC12> ping 192.168.1.1
+
+84 bytes from 192.168.1.1 icmp_seq=1 ttl=59 time=6.307 ms
+84 bytes from 192.168.1.1 icmp_seq=2 ttl=59 time=2.769 ms
+84 bytes from 192.168.1.1 icmp_seq=3 ttl=59 time=2.403 ms
+84 bytes from 192.168.1.1 icmp_seq=4 ttl=59 time=2.765 ms
+84 bytes from 192.168.1.1 icmp_seq=5 ttl=59 time=5.383 ms
+
+VPC1 TO R2'S LOOPBACKS
+VPC1> ping 192.168.2.1
+
+84 bytes from 192.168.2.1 icmp_seq=1 ttl=251 time=4.404 ms
+84 bytes from 192.168.2.1 icmp_seq=2 ttl=251 time=4.743 ms
+84 bytes from 192.168.2.1 icmp_seq=3 ttl=251 time=2.097 ms
+84 bytes from 192.168.2.1 icmp_seq=4 ttl=251 time=10.668 ms
+84 bytes from 192.168.2.1 icmp_seq=5 ttl=251 time=2.849 ms
+
+VPC1> ping 192.168.3.1
+
+84 bytes from 192.168.3.1 icmp_seq=1 ttl=251 time=4.004 ms
+84 bytes from 192.168.3.1 icmp_seq=2 ttl=251 time=7.910 ms
+84 bytes from 192.168.3.1 icmp_seq=3 ttl=251 time=2.519 ms
+84 bytes from 192.168.3.1 icmp_seq=4 ttl=251 time=3.469 ms
+84 bytes from 192.168.3.1 icmp_seq=5 ttl=251 time=2.762 ms
+
+VPC1> ping 192.168.4.1
+
+84 bytes from 192.168.4.1 icmp_seq=1 ttl=251 time=4.635 ms
+84 bytes from 192.168.4.1 icmp_seq=2 ttl=251 time=2.473 ms
+84 bytes from 192.168.4.1 icmp_seq=3 ttl=251 time=3.027 ms
+84 bytes from 192.168.4.1 icmp_seq=4 ttl=251 time=2.151 ms
+84 bytes from 192.168.4.1 icmp_seq=5 ttl=251 time=2.040 ms
+
+VPC2 TO R2'S LOOPBACKS
+VPC2> ping 192.168.2.1
+
+84 bytes from 192.168.2.1 icmp_seq=1 ttl=251 time=2.738 ms
+84 bytes from 192.168.2.1 icmp_seq=2 ttl=251 time=2.173 ms
+84 bytes from 192.168.2.1 icmp_seq=3 ttl=251 time=2.792 ms
+84 bytes from 192.168.2.1 icmp_seq=4 ttl=251 time=2.996 ms
+84 bytes from 192.168.2.1 icmp_seq=5 ttl=251 time=3.833 ms
+
+VPC2> ping 192.168.3.1
+
+84 bytes from 192.168.3.1 icmp_seq=1 ttl=251 time=1.768 ms
+84 bytes from 192.168.3.1 icmp_seq=2 ttl=251 time=2.677 ms
+84 bytes from 192.168.3.1 icmp_seq=3 ttl=251 time=3.952 ms
+84 bytes from 192.168.3.1 icmp_seq=4 ttl=251 time=3.236 ms
+84 bytes from 192.168.3.1 icmp_seq=5 ttl=251 time=10.134 ms
+
+VPC2> ping 192.168.4.1
+
+84 bytes from 192.168.4.1 icmp_seq=1 ttl=251 time=3.039 ms
+84 bytes from 192.168.4.1 icmp_seq=2 ttl=251 time=2.620 ms
+84 bytes from 192.168.4.1 icmp_seq=3 ttl=251 time=7.222 ms
+84 bytes from 192.168.4.1 icmp_seq=4 ttl=251 time=1.631 ms
+84 bytes from 192.168.4.1 icmp_seq=5 ttl=251 time=1.949 ms
+
+VPC11 TO R2'S LOOPBACKS
+VPC11> ping 192.168.2.1
+
+84 bytes from 192.168.2.1 icmp_seq=1 ttl=253 time=3.821 ms
+84 bytes from 192.168.2.1 icmp_seq=2 ttl=253 time=2.362 ms
+84 bytes from 192.168.2.1 icmp_seq=3 ttl=253 time=2.892 ms
+84 bytes from 192.168.2.1 icmp_seq=4 ttl=253 time=1.743 ms
+84 bytes from 192.168.2.1 icmp_seq=5 ttl=253 time=2.840 ms
+
+VPC11> ping 192.168.3.1
+
+84 bytes from 192.168.3.1 icmp_seq=1 ttl=253 time=2.640 ms
+84 bytes from 192.168.3.1 icmp_seq=2 ttl=253 time=3.621 ms
+84 bytes from 192.168.3.1 icmp_seq=3 ttl=253 time=3.636 ms
+84 bytes from 192.168.3.1 icmp_seq=4 ttl=253 time=3.529 ms
+84 bytes from 192.168.3.1 icmp_seq=5 ttl=253 time=2.285 ms
+
+VPC11> ping 192.168.4.1
+
+84 bytes from 192.168.4.1 icmp_seq=1 ttl=253 time=2.800 ms
+84 bytes from 192.168.4.1 icmp_seq=2 ttl=253 time=3.010 ms
+84 bytes from 192.168.4.1 icmp_seq=3 ttl=253 time=2.164 ms
+84 bytes from 192.168.4.1 icmp_seq=4 ttl=253 time=2.363 ms
+84 bytes from 192.168.4.1 icmp_seq=5 ttl=253 time=4.275 ms
+
+VPC12 TO R2'S LOOPBACKS
+VPC12> ping 192.168.2.1
+
+84 bytes from 192.168.2.1 icmp_seq=1 ttl=253 time=1.752 ms
+84 bytes from 192.168.2.1 icmp_seq=2 ttl=253 time=2.818 ms
+84 bytes from 192.168.2.1 icmp_seq=3 ttl=253 time=5.112 ms
+84 bytes from 192.168.2.1 icmp_seq=4 ttl=253 time=4.150 ms
+84 bytes from 192.168.2.1 icmp_seq=5 ttl=253 time=2.575 ms
+
+VPC12> ping 192.168.3.1
+
+84 bytes from 192.168.3.1 icmp_seq=1 ttl=253 time=3.076 ms
+84 bytes from 192.168.3.1 icmp_seq=2 ttl=253 time=2.779 ms
+84 bytes from 192.168.3.1 icmp_seq=3 ttl=253 time=2.196 ms
+84 bytes from 192.168.3.1 icmp_seq=4 ttl=253 time=3.264 ms
+84 bytes from 192.168.3.1 icmp_seq=5 ttl=253 time=3.661 ms
+
+VPC12> ping 192.168.4.1
+
+84 bytes from 192.168.4.1 icmp_seq=1 ttl=253 time=2.243 ms
+84 bytes from 192.168.4.1 icmp_seq=2 ttl=253 time=8.793 ms
+84 bytes from 192.168.4.1 icmp_seq=3 ttl=253 time=1.617 ms
+84 bytes from 192.168.4.1 icmp_seq=4 ttl=253 time=2.446 ms
+84 bytes from 192.168.4.1 icmp_seq=5 ttl=253 time=2.992 ms

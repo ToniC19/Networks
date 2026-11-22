@@ -1,0 +1,6 @@
+R2#show vrrp brief
+Interface          Grp Pri Time  Own Pre State   Master addr     Group addr
+Vl10               10  100 3609       Y  Backup  192.168.0.254   192.168.0.254  
+Vl20               20  100 3609       Y  Backup  192.168.1.254   192.168.1.254  
+Vl30               30  255 3003   Y   Y  Master  192.168.2.254   192.168.2.254  
+Vl40               40  255 3003   Y   Y  Master  192.168.3.254   192.168.3.254  

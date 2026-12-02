@@ -1,0 +1,139 @@
+Current configuration : 1490 bytes
+!
+version 15.7
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname ASBR5
+!
+boot-start-marker
+boot-end-marker
+!
+!
+!
+no aaa new-model
+!
+!
+!
+mmi polling-interval 60
+no mmi auto-configure
+no mmi pvc
+mmi snmp-timeout 180
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+          
+          
+!         
+!         
+!         
+!         
+ip cef    
+no ipv6 cef
+!         
+multilink bundle-name authenticated
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+redundancy
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+interface Loopback5
+ ip address 5.5.5.5 255.255.255.255
+ ip ospf 1 area 1
+!         
+interface Ethernet0/0
+ ip address 10.0.0.13 255.255.255.252
+ ip ospf 1 area 1
+ duplex auto
+!         
+interface Ethernet0/1
+ ip address 10.0.0.25 255.255.255.252
+ ip ospf 1 area 1
+ duplex auto
+!         
+interface Ethernet0/2
+ ip address 10.0.0.17 255.255.255.252
+ ip ospf 1 area 1
+ duplex auto
+!         
+interface Ethernet0/3
+ ip address 11.0.0.17 255.255.255.252
+ ip ospf 1 area 1
+ duplex auto
+!         
+router ospf 1
+!         
+router bgp 20
+ bgp log-neighbor-changes
+ neighbor 2.2.2.2 remote-as 50
+ neighbor 2.2.2.2 ebgp-multihop 2
+ neighbor 2.2.2.2 update-source Loopback5
+ neighbor 4.4.4.4 remote-as 30
+ neighbor 4.4.4.4 ebgp-multihop 2
+ neighbor 4.4.4.4 update-source Loopback5
+ neighbor 6.6.6.6 remote-as 10
+ neighbor 6.6.6.6 ebgp-multihop 2
+ neighbor 6.6.6.6 update-source Loopback5
+!         
+ip forward-protocol nd
+!         
+!         
+no ip http server
+no ip http secure-server
+!         
+ipv6 ioam timestamp
+!         
+!         
+!         
+control-plane
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+line con 0
+ logging synchronous
+line aux 0
+line vty 0 4
+ login    
+ transport input none
+!         
+!         
+end  

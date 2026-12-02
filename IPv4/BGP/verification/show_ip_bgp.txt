@@ -1,0 +1,156 @@
+ASBR1
+ASBR1(config)#do sho ip bgp
+BGP table version is 13, local router ID is 1.1.1.1
+Status codes: s suppressed, d damped, h history, * valid, > best, i - internal, 
+              r RIB-failure, S Stale, m multipath, b backup-path, f RT-Filter, 
+              x best-external, a additional-path, c RIB-compressed, 
+              t secondary path, 
+Origin codes: i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>   172.17.0.0/24    0.0.0.0                  0         32768 i
+ *>   172.18.0.0/24    0.0.0.0                  0         32768 i
+ *>   192.168.0.0      2.2.2.2                                0 50 10 i
+ *>   192.168.1.0      2.2.2.2                                0 50 10 i
+ *>   192.168.2.0      2.2.2.2                                0 50 20 30 i
+ *                     3.3.3.3                                0 30 30 30 30 30 i
+ *>   192.168.3.0      2.2.2.2                                0 50 20 30 i
+ *                     3.3.3.3                                0 30 30 30 30 30 i
+ *>   192.168.4.0      2.2.2.2                                0 50 20 30 i
+ *                     3.3.3.3                                0 30 30 30 30 30 i
+
+ASBR2
+ASBR2#sh ip bgp
+BGP table version is 10, local router ID is 2.2.2.2
+Status codes: s suppressed, d damped, h history, * valid, > best, i - internal, 
+              r RIB-failure, S Stale, m multipath, b backup-path, f RT-Filter, 
+              x best-external, a additional-path, c RIB-compressed, 
+              t secondary path, 
+Origin codes: i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>   172.17.0.0/24    1.1.1.1                  0             0 40 i
+ *                     5.5.5.5                                0 20 30 40 i
+ *>   172.18.0.0/24    1.1.1.1                  0             0 40 i
+ *                     5.5.5.5                                0 20 30 40 i
+ *    192.168.0.0      5.5.5.5                                0 20 10 i
+ *>                    6.6.6.6                  0             0 10 i
+ *    192.168.1.0      5.5.5.5                                0 20 10 i
+ *>                    6.6.6.6                  0             0 10 i
+ *    192.168.2.0      6.6.6.6                                0 10 20 30 i
+ *>                    5.5.5.5                                0 20 30 i
+ *    192.168.3.0      6.6.6.6                                0 10 20 30 i
+ *>                    5.5.5.5                                0 20 30 i
+ *    192.168.4.0      6.6.6.6                                0 10 20 30 i
+ *>                    5.5.5.5                                0 20 30 i
+
+ASBR3
+ASBR3#show ip bgp
+BGP table version is 10, local router ID is 3.3.3.3
+Status codes: s suppressed, d damped, h history, * valid, > best, i - internal, 
+              r RIB-failure, S Stale, m multipath, b backup-path, f RT-Filter, 
+              x best-external, a additional-path, c RIB-compressed, 
+              t secondary path, 
+Origin codes: i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>   172.17.0.0/24    1.1.1.1                  0    200      0 40 i
+ *>   172.18.0.0/24    1.1.1.1                  0    200      0 40 i
+ *>   192.168.0.0      1.1.1.1                       200      0 40 50 10 i
+ *>   192.168.1.0      1.1.1.1                       200      0 40 50 10 i
+ *>i  192.168.2.0      7.7.7.7                  0    100      0 i
+ *>i  192.168.3.0      7.7.7.7                  0    100      0 i
+ *>i  192.168.4.0      7.7.7.7                  0    100      0 i
+
+ASBR4
+ASBR4#show ip bgp
+BGP table version is 10, local router ID is 4.4.4.4
+Status codes: s suppressed, d damped, h history, * valid, > best, i - internal, 
+              r RIB-failure, S Stale, m multipath, b backup-path, f RT-Filter, 
+              x best-external, a additional-path, c RIB-compressed, 
+              t secondary path, 
+Origin codes: i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>i  172.17.0.0/24    1.1.1.1                  0    200      0 40 i
+ *>i  172.18.0.0/24    1.1.1.1                  0    200      0 40 i
+ *>i  192.168.0.0      1.1.1.1                  0    200      0 40 50 10 i
+ *                     5.5.5.5                                0 20 10 i
+ *>i  192.168.1.0      1.1.1.1                  0    200      0 40 50 10 i
+ *                     5.5.5.5                                0 20 10 i
+ *>i  192.168.2.0      7.7.7.7                  0    100      0 i
+ *>i  192.168.3.0      7.7.7.7                  0    100      0 i
+ *>i  192.168.4.0      7.7.7.7                  0    100      0 i
+
+ASBR5#show ip bgp
+BGP table version is 8, local router ID is 5.5.5.5
+Status codes: s suppressed, d damped, h history, * valid, > best, i - internal, 
+              r RIB-failure, S Stale, m multipath, b backup-path, f RT-Filter, 
+              x best-external, a additional-path, c RIB-compressed, 
+              t secondary path, 
+Origin codes: i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *    172.17.0.0/24    6.6.6.6                                0 10 50 40 i
+ *                     2.2.2.2                                0 50 40 i
+ *>                    4.4.4.4                                0 30 40 i
+ *    172.18.0.0/24    6.6.6.6                                0 10 50 40 i
+ *                     2.2.2.2                                0 50 40 i
+ *>                    4.4.4.4                                0 30 40 i
+ *    192.168.0.0      4.4.4.4                                0 30 40 50 10 i
+ *                     2.2.2.2                                0 50 10 i
+ *>                    6.6.6.6                  0             0 10 i
+ *    192.168.1.0      4.4.4.4                                0 30 40 50 10 i
+ *                     2.2.2.2                                0 50 10 i
+ *>                    6.6.6.6                  0             0 10 i
+ *>   192.168.2.0      4.4.4.4                                0 30 i
+ *>   192.168.3.0      4.4.4.4                                0 30 i
+ *>   192.168.4.0      4.4.4.4                                0 30 i
+
+R1
+R1#show ip bgp
+BGP table version is 10, local router ID is 6.6.6.6
+Status codes: s suppressed, d damped, h history, * valid, > best, i - internal, 
+              r RIB-failure, S Stale, m multipath, b backup-path, f RT-Filter, 
+              x best-external, a additional-path, c RIB-compressed, 
+              t secondary path, 
+Origin codes: i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>   172.17.0.0/24    2.2.2.2                                0 50 40 i
+ *                     5.5.5.5                                0 20 30 40 i
+ *>   172.18.0.0/24    2.2.2.2                                0 50 40 i
+ *                     5.5.5.5                                0 20 30 40 i
+ *>   192.168.0.0      0.0.0.0                  0         32768 i
+ *>   192.168.1.0      0.0.0.0                  0         32768 i
+ *    192.168.2.0      2.2.2.2                                0 50 20 30 i
+ *>                    5.5.5.5                                0 20 30 i
+ *    192.168.3.0      2.2.2.2                                0 50 20 30 i
+ *>                    5.5.5.5                                0 20 30 i
+ *    192.168.4.0      2.2.2.2                                0 50 20 30 i
+ *>                    5.5.5.5                                0 20 30 i
+
+R2
+R2#show ip bgp
+BGP table version is 10, local router ID is 192.168.4.1
+Status codes: s suppressed, d damped, h history, * valid, > best, i - internal, 
+              r RIB-failure, S Stale, m multipath, b backup-path, f RT-Filter, 
+              x best-external, a additional-path, c RIB-compressed, 
+              t secondary path, 
+Origin codes: i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>i  172.17.0.0/24    1.1.1.1                  0    200      0 40 i
+ *>i  172.18.0.0/24    1.1.1.1                  0    200      0 40 i
+ *>i  192.168.0.0      1.1.1.1                  0    200      0 40 50 10 i
+ *>i  192.168.1.0      1.1.1.1                  0    200      0 40 50 10 i
+ *>   192.168.2.0      0.0.0.0                  0         32768 i
+ *>   192.168.3.0      0.0.0.0                  0         32768 i
+ *>   192.168.4.0      0.0.0.0                  0         32768 i

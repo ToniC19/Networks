@@ -1,0 +1,57 @@
+192.168.0.0/24 - 172.16.1.0/24
+R1#ping 172.16.1.254 source 192.168.0.254
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 172.16.1.254, timeout is 2 seconds:
+Packet sent with a source address of 192.168.0.254 
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms
+
+
+
+192.168.0.0/24 - 172.16.2.0/24
+R1#ping 172.16.2.254 source 192.168.0.254
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 172.16.2.254, timeout is 2 seconds:
+Packet sent with a source address of 192.168.0.254 
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 2/2/4 ms
+
+
+
+192.168.1.0/24 - 172.16.1.0/24
+R1#ping 172.16.1.254 source 192.168.1.254
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 172.16.1.254, timeout is 2 seconds:
+Packet sent with a source address of 192.168.1.254 
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms
+
+
+
+192.168.1.0/24 - 172.16.2.0/24
+R1#ping 172.16.2.254 source 192.168.1.254
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 172.16.2.254, timeout is 2 seconds:
+Packet sent with a source address of 192.168.1.254 
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms
+
+
+
+192.168.2.0/24 - 172.16.1.0/24
+R1#ping 172.16.1.254 source 192.168.2.254
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 172.16.1.254, timeout is 2 seconds:
+Packet sent with a source address of 192.168.2.254 
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms
+
+
+
+192.168.2.0/24 - 172.16.2.0/24 
+R1#ping 172.16.2.254 source 192.168.2.254
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 172.16.2.254, timeout is 2 seconds:
+Packet sent with a source address of 192.168.2.254 
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms

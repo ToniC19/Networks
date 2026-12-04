@@ -1,0 +1,138 @@
+Current configuration : 1342 bytes
+!
+version 15.7
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname R5
+!
+boot-start-marker
+boot-end-marker
+!
+!
+!
+no aaa new-model
+!
+!
+!
+mmi polling-interval 60
+no mmi auto-configure
+no mmi pvc
+mmi snmp-timeout 180
+!         
+!         
+!         
+!         
+!         
+no ip icmp rate-limit unreachable
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+          
+          
+!         
+!         
+!         
+!         
+no ip domain lookup
+ip cef    
+no ipv6 cef
+!         
+multilink bundle-name authenticated
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+redundancy
+!         
+no cdp log mismatch duplex
+!         
+ip tcp synwait-time 5
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+interface Loopback1
+ ip address 172.16.1.254 255.255.255.0
+!         
+interface Loopback2
+ ip address 172.16.2.254 255.255.255.0
+!         
+interface Ethernet0/0
+ ip address 10.10.10.10 255.255.255.252
+ ip ospf 1 area 1
+ duplex auto
+!         
+interface Ethernet0/1
+ no ip address
+ duplex auto
+!         
+interface Ethernet0/2
+ no ip address
+ duplex auto
+!         
+interface Ethernet0/3
+ no ip address
+ duplex auto
+!         
+router ospf 1
+ router-id 2.2.2.2
+ network 172.16.1.0 0.0.0.255 area 1
+ network 172.16.2.0 0.0.0.255 area 1
+!         
+ip forward-protocol nd
+!         
+!         
+no ip http server
+no ip http secure-server
+!         
+ipv6 ioam timestamp
+!         
+!         
+!         
+control-plane
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+line con 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+line aux 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+line vty 0 4
+ login    
+ transport input none
+!         
+!         
+end

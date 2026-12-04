@@ -1,0 +1,7 @@
+R4#show ip ospf neighbor 
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+1.1.1.1           1   FULL/DROTHER    00:00:37    10.10.10.1      Ethernet0/0
+2.2.2.2           1   FULL/DROTHER    00:00:35    10.10.10.2      Ethernet0/0
+3.3.3.3           1   FULL/BDR        00:00:32    10.10.10.3      Ethernet0/0
+2.2.2.2           1   FULL/BDR        00:00:37    10.10.10.10     Ethernet0/1

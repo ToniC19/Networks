@@ -1,0 +1,109 @@
+2001:FE01::/64 - 2001:EF01::/64
+R1#ping ipv6 2001:EF01::1 source 2001:FE01::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:EF01::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:FE01::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/3 ms
+
+
+
+2001:FE02::/64 - 2001:EF01::/64
+R1#ping ipv6 2001:EF01::1 source 2001:FE02::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:EF01::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:FE02::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms
+
+
+
+2001:FE03::/64 - 2001:EF01::/64
+R1#ping ipv6 2001:EF01::1 source 2001:FE03::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:EF01::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:FE03::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/1 ms
+
+
+
+2001:FE01::/64 - 2001:EF02::/64
+R1#ping ipv6 2001:EF02::1 source 2001:FE01::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:EF02::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:FE01::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/1 ms
+
+
+
+2001:FE02::/64 - 2001:EF02::/64
+R1#ping ipv6 2001:EF02::1 source 2001:FE02::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:EF02::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:FE02::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms
+
+
+
+2001:FE03::/64 - 2001:EF02::/64
+R1#ping ipv6 2001:EF02::1 source 2001:FE03::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:EF02::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:FE03::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms
+
+
+
+2001:FE01::/64 - 2001:BC01::/64
+R1(config)#do ping ipv6 2001:BC01::1 source 2001:FE01::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:BC01::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:FE01::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms
+
+
+
+2001:FE02::/64 - 2001:BC01::/64
+R1#
+*Dec  4 19:46:37.969: %SYS-5-CONFIG_I: Configured from console by console
+R1#ping ipv6 2001:BC01::1 source 2001:FE02::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:BC01::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:FE02::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/1 ms
+
+
+
+2001:FE03::/64 - 2001:BC01::/64
+R1#ping ipv6 2001:BC01::1 source 2001:FE03::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:BC01::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:FE03::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/1 ms
+
+
+
+2001:BC01::/64 - 2001:EF01::/64
+R7#ping ipv6 2001:EF01::1 source 2001:BC01::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:EF01::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:BC01::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms
+
+
+
+2001:BC01::/64 - 2001:EF02::/64
+R7#ping ipv6 2001:EF02::1 source 2001:BC01::1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 2001:EF02::1, timeout is 2 seconds:
+Packet sent with a source address of 2001:BC01::1
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/3 ms

@@ -1,0 +1,8 @@
+R3#show ipv6 ospf nei
+
+            OSPFv3 Router with ID (3.3.3.3) (Process ID 1)
+
+Neighbor ID     Pri   State           Dead Time   Interface ID    Interface
+6.6.6.6           1   FULL/DR         00:00:37    4               Ethernet0/2
+2.2.2.2           1   FULL/DR         00:00:31    4               Ethernet0/0
+4.4.4.4           1   FULL/BDR        00:00:34    3               Ethernet0/1

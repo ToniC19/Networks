@@ -1,0 +1,26 @@
+IPv6 Routing Table - default - 8 entries
+Codes: C - Connected, L - Local, S - Static, U - Per-user Static route
+       B - BGP, HA - Home Agent, MR - Mobile Router, R - RIP
+       H - NHRP, I1 - ISIS L1, I2 - ISIS L2, IA - ISIS interarea
+       IS - ISIS summary, D - EIGRP, EX - EIGRP external, NM - NEMO
+       ND - ND Default, NDp - ND Prefix, DCE - Destination, NDr - Redirect
+       RL - RPL, O - OSPF Intra, OI - OSPF Inter, OE1 - OSPF ext 1
+       OE2 - OSPF ext 2, ON1 - OSPF NSSA ext 1, ON2 - OSPF NSSA ext 2
+       la - LISP alt, lr - LISP site-registrations, ld - LISP dyn-eid
+       lA - LISP away, a - Application
+C   2001:BC01::/64 [0/0]
+     via Loopback1, directly connected
+L   2001:BC01::1/128 [0/0]
+     via Loopback1, receive
+OI  2001:EF01::1/128 [110/40]
+     via FE80::A8BB:CCFF:FE00:620, Ethernet0/0
+OI  2001:EF02::1/128 [110/40]
+     via FE80::A8BB:CCFF:FE00:620, Ethernet0/0
+OI  2001:FE01::1/128 [110/30]
+     via FE80::A8BB:CCFF:FE00:620, Ethernet0/0
+OI  2001:FE02::1/128 [110/30]
+     via FE80::A8BB:CCFF:FE00:620, Ethernet0/0
+OI  2001:FE03::1/128 [110/30]
+     via FE80::A8BB:CCFF:FE00:620, Ethernet0/0
+L   FF00::/8 [0/0]
+     via Null0, receive

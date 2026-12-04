@@ -1,0 +1,8 @@
+R2#show ipv6 ospf neighbor 
+
+            OSPFv3 Router with ID (2.2.2.2) (Process ID 1)
+
+Neighbor ID     Pri   State           Dead Time   Interface ID    Interface
+6.6.6.6           1   FULL/BDR        00:00:31    3               Ethernet0/2
+3.3.3.3           1   FULL/BDR        00:00:33    3               Ethernet0/1
+1.1.1.1           1   FULL/DR         00:00:31    3               Ethernet0/0

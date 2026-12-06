@@ -1,0 +1,141 @@
+Current configuration : 1526 bytes
+!
+! Last configuration change at 00:04:36 UTC Sun Dec 6 2026
+! NVRAM config last updated at 00:33:22 UTC Sun Dec 6 2026
+!
+version 15.7
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname ISP1
+!
+boot-start-marker
+boot-end-marker
+!
+!
+!
+no aaa new-model
+!
+!
+!
+mmi polling-interval 60
+no mmi auto-configure
+no mmi pvc
+mmi snmp-timeout 180
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+          
+          
+!         
+!         
+!         
+!         
+ip cef    
+no ipv6 cef
+!         
+multilink bundle-name authenticated
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+redundancy
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+interface Loopback1
+ ip address 1.1.1.1 255.255.255.255
+!         
+interface Ethernet0/0
+ ip address dhcp
+ ip nat outside
+ ip virtual-reassembly in
+ duplex auto
+!         
+interface Ethernet0/1
+ ip address 20.20.20.1 255.255.255.252
+ ip nat inside
+ ip virtual-reassembly in
+ duplex auto
+!         
+interface Ethernet0/2
+ no ip address
+ shutdown 
+ duplex auto
+!         
+interface Ethernet0/3
+ no ip address
+ shutdown 
+ duplex auto
+!         
+router bgp 10
+ bgp log-neighbor-changes
+ network 192.168.15.0
+ neighbor 3.3.3.3 remote-as 30
+ neighbor 3.3.3.3 ebgp-multihop 2
+ neighbor 3.3.3.3 update-source Loopback1
+!         
+ip forward-protocol nd
+!         
+!         
+no ip http server
+no ip http secure-server
+ip nat inside source list 1 interface Ethernet0/0 overload
+ip route 3.3.3.3 255.255.255.255 20.20.20.2
+!         
+ipv6 ioam timestamp
+!         
+!         
+access-list 1 permit any
+!         
+control-plane
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+!         
+line con 0
+ logging synchronous
+line aux 0
+line vty 0 4
+ login    
+ transport input none
+!         
+ntp server pool.ntp.org
+ntp server 34.202.215.187
+!         
+end  

@@ -1,0 +1,18 @@
+VPC> ping 1.1.1.1
+
+84 bytes from 1.1.1.1 icmp_seq=1 ttl=253 time=3.020 ms
+84 bytes from 1.1.1.1 icmp_seq=2 ttl=253 time=1.817 ms
+84 bytes from 1.1.1.1 icmp_seq=3 ttl=253 time=2.114 ms
+84 bytes from 1.1.1.1 icmp_seq=4 ttl=253 time=2.226 ms
+84 bytes from 1.1.1.1 icmp_seq=5 ttl=253 time=1.914 ms
+
+VPC> trace 1.1.1.1
+trace to 1.1.1.1, 8 hops max, press Ctrl+C to stop
+ 1   192.168.0.254   1.911 ms  2.424 ms  1.161 ms
+ 2   10.0.0.1   1.466 ms  1.660 ms  1.623 ms
+ 3   30.30.30.1   2.347 ms  2.249 ms  2.002 ms
+ 4   192.168.15.1   25.876 ms  3.507 ms  3.652 ms
+ 5   10.3.14.251   7.257 ms  *  *
+ 6   152.255.181.9   7.804 ms  7.668 ms  7.816 ms
+ 7   152.255.190.149   6.030 ms  6.191 ms  6.424 ms
+ 8   187.100.54.48   6.189 ms  6.450 ms  5.057 ms

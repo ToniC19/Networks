@@ -1,0 +1,12 @@
+VPC2> ping 192.168.2.1
+
+84 bytes from 192.168.2.1 icmp_seq=1 ttl=63 time=3.032 ms
+84 bytes from 192.168.2.1 icmp_seq=2 ttl=63 time=1.572 ms
+84 bytes from 192.168.2.1 icmp_seq=3 ttl=63 time=1.796 ms
+84 bytes from 192.168.2.1 icmp_seq=4 ttl=63 time=1.084 ms
+84 bytes from 192.168.2.1 icmp_seq=5 ttl=63 time=1.914 ms
+
+VPC2> trace 192.168.2.1
+trace to 192.168.2.1, 8 hops max, press Ctrl+C to stop
+ 1   192.168.1.254   0.629 ms  0.471 ms  0.778 ms
+ 2   *192.168.2.1   1.936 ms (ICMP type:3, code:3, Destination port unreachable)

@@ -1,0 +1,13 @@
+R2#show run | section bgp
+router bgp 30
+ bgp log-neighbor-changes
+ network 4.4.4.4 mask 255.255.255.255
+ network 192.168.0.0
+ network 192.168.1.0
+ network 192.168.2.0
+ neighbor 1.1.1.1 remote-as 10
+ neighbor 1.1.1.1 ebgp-multihop 2
+ neighbor 1.1.1.1 update-source Loopback1
+ neighbor 2.2.2.2 remote-as 20
+ neighbor 2.2.2.2 ebgp-multihop 2
+ neighbor 2.2.2.2 update-source Loopback1

@@ -1,0 +1,12 @@
+VPC2> ping 3.3.3.3
+
+84 bytes from 3.3.3.3 icmp_seq=1 ttl=254 time=0.811 ms
+84 bytes from 3.3.3.3 icmp_seq=2 ttl=254 time=1.088 ms
+84 bytes from 3.3.3.3 icmp_seq=3 ttl=254 time=1.725 ms
+84 bytes from 3.3.3.3 icmp_seq=4 ttl=254 time=2.353 ms
+84 bytes from 3.3.3.3 icmp_seq=5 ttl=254 time=1.419 ms
+
+VPC2> trace 3.3.3.3
+trace to 3.3.3.3, 8 hops max, press Ctrl+C to stop
+ 1   192.168.1.254   1.261 ms  1.189 ms  1.197 ms
+ 2   *10.0.0.1   1.735 ms (ICMP type:3, code:3, Destination port unreachable)

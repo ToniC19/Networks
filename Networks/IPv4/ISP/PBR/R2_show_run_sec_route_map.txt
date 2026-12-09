@@ -1,0 +1,8 @@
+R2#show run | sec route-map
+ ip policy route-map VLAN10_ISP2
+route-map VLAN10_ISP2 permit 10
+ match ip address VLAN10_ICMP
+ set ip next-hop recursive 1.1.1.1
+route-map VLAN10_ISP2 permit 20
+ match ip address 1
+ set ip next-hop recursive 2.2.2.2

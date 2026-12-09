@@ -1,0 +1,8 @@
+ISP2#show run | sec bgp
+router bgp 20
+ bgp log-neighbor-changes
+ network 192.168.15.0
+ neighbor 3.3.3.3 remote-as 30
+ neighbor 3.3.3.3 ebgp-multihop 2
+ neighbor 3.3.3.3 update-source Loopback1
+ neighbor 3.3.3.3 route-map PREPEND out

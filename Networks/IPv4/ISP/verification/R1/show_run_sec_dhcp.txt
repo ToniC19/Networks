@@ -1,0 +1,16 @@
+R1#show run | section dhcp
+ip dhcp excluded-address 192.168.1.254
+ip dhcp excluded-address 192.168.0.254
+ip dhcp excluded-address 192.168.2.254
+ip dhcp pool VLAN10
+ network 192.168.0.0 255.255.255.0
+ dns-server 8.8.8.8 
+ default-router 192.168.0.254 
+ip dhcp pool VLAN20
+ network 192.168.1.0 255.255.255.0
+ dns-server 8.8.8.8 
+ default-router 192.168.1.254 
+ip dhcp pool VLAN30
+ network 192.168.2.0 255.255.255.0
+ dns-server 8.8.8.8 
+ default-router 192.168.2.254 

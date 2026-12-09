@@ -1,0 +1,4 @@
+ISP1#show run | sec nat
+ ip nat outside
+ ip nat inside
+ip nat inside source list 1 interface Ethernet0/0 overload

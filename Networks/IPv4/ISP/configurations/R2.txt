@@ -1,6 +1,4 @@
-Current configuration : 1769 bytes
-!
-! Last configuration change at 00:38:33 UTC Sun Dec 6 2026
+Current configuration : 2058 bytes
 !
 version 15.7
 service timestamps debug datetime msec
@@ -20,8 +18,6 @@ no aaa new-model
 !
 mmi polling-interval 60
 no mmi auto-configure
- --More-- 
-*Dec  6 00:38:33.391: %SYS-5-CONFIG_I: Configured from console by console
 no mmi pvc
 mmi snmp-timeout 180
 !         
@@ -92,6 +88,7 @@ interface Ethernet0/1
 !         
 interface Ethernet0/2
  ip address 10.0.0.1 255.255.255.252
+ ip policy route-map VLAN10_ISP2
  ip ospf 1 area 1
  duplex auto
 !         
@@ -123,9 +120,21 @@ ip route 0.0.0.0 0.0.0.0 1.1.1.1
 ip route 1.1.1.1 255.255.255.255 20.20.20.1
 ip route 2.2.2.2 255.255.255.255 30.30.30.1
 !         
+ip access-list extended VLAN10_ICMP
+ permit icmp 192.168.0.0 0.0.0.255 host 1.1.1.1
+!         
 ipv6 ioam timestamp
 !         
+route-map VLAN10_ISP2 permit 10
+ match ip address VLAN10_ICMP
+ set ip next-hop recursive 1.1.1.1
 !         
+route-map VLAN10_ISP2 permit 20
+ match ip address 1
+ set ip next-hop recursive 2.2.2.2
+!         
+!         
+access-list 1 permit 192.168.0.0 0.0.0.255
 !         
 control-plane
 !         

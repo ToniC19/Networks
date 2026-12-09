@@ -1,0 +1,7 @@
+ISP1#show run | section bgp
+router bgp 10
+ bgp log-neighbor-changes
+ network 192.168.15.0
+ neighbor 3.3.3.3 remote-as 30
+ neighbor 3.3.3.3 ebgp-multihop 2
+ neighbor 3.3.3.3 update-source Loopback1

@@ -1,0 +1,16 @@
+ISP2#show ip bgp
+BGP table version is 6, local router ID is 2.2.2.2
+Status codes: s suppressed, d damped, h history, * valid, > best, i - internal, 
+              r RIB-failure, S Stale, m multipath, b backup-path, f RT-Filter, 
+              x best-external, a additional-path, c RIB-compressed, 
+              t secondary path, 
+Origin codes: i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>   4.4.4.4/32       3.3.3.3                 11             0 30 i
+ *>   192.168.0.0      3.3.3.3                 20             0 30 i
+ *>   192.168.1.0      3.3.3.3                 20             0 30 i
+ *>   192.168.2.0      3.3.3.3                 20             0 30 i
+ *    192.168.15.0     3.3.3.3                                0 30 10 i
+ *>                    0.0.0.0                  0         32768 i

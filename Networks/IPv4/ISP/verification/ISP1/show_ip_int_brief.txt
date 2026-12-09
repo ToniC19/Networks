@@ -1,0 +1,8 @@
+ISP1#show ip int brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                192.168.15.12   YES DHCP   up                    up      
+Ethernet0/1                20.20.20.1      YES NVRAM  up                    up      
+Ethernet0/2                unassigned      YES NVRAM  administratively down down    
+Ethernet0/3                unassigned      YES NVRAM  administratively down down    
+Loopback1                  1.1.1.1         YES NVRAM  up                    up      
+NVI0                       1.1.1.1         YES unset  up                    up  

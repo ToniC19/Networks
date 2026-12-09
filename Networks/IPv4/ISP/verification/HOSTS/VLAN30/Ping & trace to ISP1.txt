@@ -1,0 +1,13 @@
+VPC3> ping 1.1.1.1
+
+84 bytes from 1.1.1.1 icmp_seq=1 ttl=253 time=2.923 ms
+84 bytes from 1.1.1.1 icmp_seq=2 ttl=253 time=1.701 ms
+84 bytes from 1.1.1.1 icmp_seq=3 ttl=253 time=1.519 ms
+84 bytes from 1.1.1.1 icmp_seq=4 ttl=253 time=2.678 ms
+84 bytes from 1.1.1.1 icmp_seq=5 ttl=253 time=2.626 ms
+
+VPC3> trace 1.1.1.1
+trace to 1.1.1.1, 8 hops max, press Ctrl+C to stop
+ 1   192.168.2.254   1.151 ms  1.604 ms  1.573 ms
+ 2   10.0.0.1   2.154 ms  0.946 ms  0.909 ms
+ 3   *20.20.20.1   1.347 ms (ICMP type:3, code:3, Destination port unreachable)  *

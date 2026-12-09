@@ -1,0 +1,3 @@
+ISP2#show ip access-lists 
+Standard IP access list 1
+    10 permit any (50 matches)

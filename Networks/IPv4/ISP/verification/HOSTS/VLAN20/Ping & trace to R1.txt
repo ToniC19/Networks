@@ -1,0 +1,11 @@
+VPC2> ping 4.4.4.4
+
+84 bytes from 4.4.4.4 icmp_seq=1 ttl=255 time=1.654 ms
+84 bytes from 4.4.4.4 icmp_seq=2 ttl=255 time=1.710 ms
+84 bytes from 4.4.4.4 icmp_seq=3 ttl=255 time=1.248 ms
+84 bytes from 4.4.4.4 icmp_seq=4 ttl=255 time=1.017 ms
+84 bytes from 4.4.4.4 icmp_seq=5 ttl=255 time=1.166 ms
+
+VPC2> trace 4.4.4.4
+trace to 4.4.4.4, 8 hops max, press Ctrl+C to stop
+ 1   *192.168.1.254   1.277 ms (ICMP type:3, code:3, Destination port unreachable)

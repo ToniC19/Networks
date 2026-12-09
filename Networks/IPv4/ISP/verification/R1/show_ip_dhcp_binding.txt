@@ -1,0 +1,8 @@
+R1#show ip dhcp binding
+Bindings from all pools not associated with VRF:
+IP address          Client-ID/     Lease expiration        Type
+    Hardware address/
+    User name
+192.168.0.1         0100.5079.6668.47       Dec 08 2026 03:48 PM    Automatic
+192.168.1.1         0100.5079.6668.46       Dec 08 2026 03:49 PM    Automatic
+192.168.2.1         0100.5079.6668.48       Dec 08 2026 03:52 PM    Automatic

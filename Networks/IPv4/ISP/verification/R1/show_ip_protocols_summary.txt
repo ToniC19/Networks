@@ -1,0 +1,7 @@
+R1#show ip protocols summary 
+Index Process Name
+0     connected
+1     static
+2     application
+3     ospf 1
+*** IP Routing is NSF aware ***

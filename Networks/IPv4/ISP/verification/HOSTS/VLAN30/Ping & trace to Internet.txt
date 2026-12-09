@@ -1,0 +1,18 @@
+VPC3> ping 8.8.8.8
+
+84 bytes from 8.8.8.8 icmp_seq=1 ttl=112 time=8.507 ms
+84 bytes from 8.8.8.8 icmp_seq=2 ttl=112 time=8.898 ms
+84 bytes from 8.8.8.8 icmp_seq=3 ttl=112 time=8.740 ms
+84 bytes from 8.8.8.8 icmp_seq=4 ttl=112 time=9.627 ms
+84 bytes from 8.8.8.8 icmp_seq=5 ttl=112 time=8.600 ms
+
+VPC3> trace 8.8.8.8
+trace to 8.8.8.8, 8 hops max, press Ctrl+C to stop
+ 1   192.168.2.254   0.733 ms  0.854 ms  0.738 ms
+ 2   10.0.0.1   2.322 ms  1.043 ms  0.692 ms
+ 3   20.20.20.1   0.961 ms  0.954 ms  1.389 ms
+ 4   192.168.15.1   10.548 ms  2.398 ms  2.436 ms
+ 5   10.3.14.251   5.952 ms  *  *
+ 6   152.255.181.1   7.365 ms  8.295 ms  7.135 ms
+ 7   187.100.194.0   6.348 ms  6.331 ms  6.377 ms
+ 8   187.100.54.48   6.517 ms  7.060 ms  7.694 ms

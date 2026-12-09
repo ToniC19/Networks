@@ -1,0 +1,8 @@
+R2#show ip int brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                20.20.20.2      YES NVRAM  up                    up      
+Ethernet0/1                30.30.30.2      YES NVRAM  up                    up      
+Ethernet0/2                10.0.0.1        YES NVRAM  up                    up      
+Ethernet0/2.10             unassigned      YES unset  deleted               down    
+Ethernet0/3                unassigned      YES NVRAM  down                  down    
+Loopback1                  3.3.3.3         YES NVRAM  up                    up 

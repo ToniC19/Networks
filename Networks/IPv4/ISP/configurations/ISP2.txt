@@ -1,9 +1,8 @@
 Building configuration...
 
-Current configuration : 1459 bytes
+Current configuration : 1567 bytes
 !
-! Last configuration change at 22:57:10 UTC Sat Dec 5 2026
-! NVRAM config last updated at 00:33:26 UTC Sun Dec 6 2026
+! Last configuration change at 15:57:47 UTC Mon Dec 7 2026
 !
 version 15.7
 service timestamps debug datetime msec
@@ -81,10 +80,14 @@ interface Loopback1
 !         
 interface Ethernet0/0
  ip address dhcp
+ ip nat outside
+ ip virtual-reassembly in
  duplex auto
 !         
 interface Ethernet0/1
  ip address 30.30.30.1 255.255.255.252
+ ip nat inside
+ ip virtual-reassembly in
  duplex auto
 !         
 interface Ethernet0/2
@@ -110,6 +113,7 @@ ip forward-protocol nd
 !         
 no ip http server
 no ip http secure-server
+ip nat inside source list 1 interface Ethernet0/0 overload
 ip route 3.3.3.3 255.255.255.255 30.30.30.2
 !         
 ipv6 ioam timestamp
@@ -118,6 +122,7 @@ route-map PREPEND permit 10
  set as-path prepend 20 20 20
 !         
 !         
+access-list 1 permit any
 !         
 control-plane
 !         
@@ -138,4 +143,4 @@ line vty 0 4
 ntp server 34.202.215.187
 ntp server pool.ntp.org
 !         
-end  
+end    

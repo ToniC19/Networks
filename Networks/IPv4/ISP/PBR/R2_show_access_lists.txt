@@ -1,0 +1,5 @@
+R2#show access-lists
+Standard IP access list 1
+    10 permit 192.168.0.0, wildcard bits 0.0.0.255 (182 matches)
+Extended IP access list VLAN10_ICMP
+    1 permit icmp 192.168.0.0 0.0.0.255 host 1.1.1.1

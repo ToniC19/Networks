@@ -1,0 +1,13 @@
+R2#ping 172.16.1.254 source 192.168.2.254
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 172.16.1.254, timeout is 2 seconds:
+Packet sent with a source address of 192.168.2.254 
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/2 ms
+
+R2#traceroute 172.16.1.254 source 192.168.2.254
+Type escape sequence to abort.
+Tracing the route to 172.16.1.254
+VRF info: (vrf in name/id, vrf out name/id)
+  1 10.10.10.4 2 msec 2 msec 1 msec
+  2 10.10.10.10 2 msec 1 msec 1 msec

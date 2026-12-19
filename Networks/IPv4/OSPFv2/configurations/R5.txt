@@ -1,4 +1,8 @@
-Current configuration : 1342 bytes
+Building configuration...
+
+Current configuration : 1403 bytes
+!
+! Last configuration change at 15:59:50 UTC Wed Dec 9 2026
 !
 version 15.7
 service timestamps debug datetime msec
@@ -99,7 +103,7 @@ interface Ethernet0/3
  duplex auto
 !         
 router ospf 1
- router-id 2.2.2.2
+ router-id 5.5.5.5
  network 172.16.1.0 0.0.0.255 area 1
  network 172.16.2.0 0.0.0.255 area 1
 !         
@@ -135,4 +139,4 @@ line vty 0 4
  transport input none
 !         
 !         
-end
+end   

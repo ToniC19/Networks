@@ -1,4 +1,8 @@
-Current configuration : 1445 bytes
+Building configuration...
+
+Current configuration : 1444 bytes
+!
+! Last configuration change at 15:32:03 UTC Wed Dec 9 2026
 !
 version 15.7
 service timestamps debug datetime msec
@@ -81,9 +85,6 @@ interface Loopback0
 interface Loopback1
  ip address 192.168.1.254 255.255.255.0
 !         
-interface Loopback2
- ip address 192.168.2.254 255.255.255.0
-!         
 interface Ethernet0/0
  ip address 10.10.10.1 255.255.255.248
  ip ospf 1 area 0
@@ -139,4 +140,4 @@ line vty 0 4
  transport input none
 !         
 !         
-end  
+end   

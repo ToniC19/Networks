@@ -1,16 +1,16 @@
-# VPN TUNNEL BETWEEN THE HEADQUARTERS AND BRANCH 10 DOWN
+# VPN TUNNEL BETWEEN HEADQUARTERS AND BRANCH 10 DOWN
 
 ## SUMMARY
 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
+1. The IPsec VPN tunnel between Headquarters and Branch 10 was down.
+2. The gateway settings and pre-shared key showed no errors.
+3. Address objects were correct, and the firewall policies referenced them and were enabled.
+4. The VPN zone on both FortiGates had no member interface.
+5. The IPsec tunnel interface was added to the VPN zone on both devices.
+6. The tunnel came up and hosts on both LANs could reach each other.
 
 ## 1. PROBLEM DESCRIPTION
-The VPN tunnel between the headquarter and branch 10 was down.
+The VPN tunnel between Headquarters and Branch 10 was down.
 
 #### FORTIGATE_BRANCH10
 ![alt text](image-4.png)
@@ -20,34 +20,37 @@ The VPN tunnel between the headquarter and branch 10 was down.
 
 
 ## 2. TROUBLESHOOTING METHODOLOGY
-### 2.1. INSPECTION ON TUNNEL CONFIGURATION
-The configuration on each tunnel was inspect to check addresses and the pre-shared key
+### 2.1. INSPECTION OF TUNNEL CONFIGURATION
+The tunnel configuration on each device was inspected to check the gateway addresses and the pre-shared key.
 
 #### FORTIGATE_HEADQUARTER
 ![alt text](image-11.png)
 #### FORTIGATE_BRANCH10
 ![alt text](image-10.png)
 
-The Headquarter's fortigate is set to dial-up, so there's no static address configured.
-The pre-shared key for IPsec phase 1 was correct on both fortigates
+The Headquarters FortiGate is configured as a dial-up server, so no static remote gateway is defined for the branch. The branch initiates the connection to Headquarters.
+The IPsec phase 1 pre-shared key matched on both FortiGates.
 
-### 2.2. INSPECTION ON TUNNEL OBJECTS
+### 2.2. INSPECTION OF TUNNEL OBJECTS
+The tunnel objects were reviewed on both devices.
+
 #### FORTIGATE_HEADQUARTER
 ![alt text](image-6.png)
 
 #### FORTIGATE_BRANCH10
 ![alt text](image-7.png)
 
-### 2.3. INSPECTION ON ADDRESS OBJECTS
+### 2.3. INSPECTION OF ADDRESS OBJECTS
 #### FORTIGATE_HEADQUARTER
 ![alt text](image-8.png)
 
 #### FORTIGATE_BRANCH10
 ![alt text](image-9.png)
-Addresses were correct set up
 
-### 2.4. INSPECTION ON FIREWALL POLICIES
-Since all addresses objects were correctly configured, a misconfigured policy was suspected
+The address objects were correctly configured.
+
+### 2.4. INSPECTION OF FIREWALL POLICIES
+Since the address objects were correct, a misconfigured firewall policy was suspected.
 
 #### FORTIGATE_HEADQUARTER
 ![alt text](image-12.png)
@@ -55,18 +58,18 @@ Since all addresses objects were correctly configured, a misconfigured policy wa
 #### FORTIGATE_BRANCH10
 ![alt text](image-13.png)
 
-Policies were pointing to the right address objects and were all enabled. A misconfiguration in the VPN zones was suspected.
+The policies were enabled and referenced the correct address objects. Attention then turned to the VPN zones used by the policies.
 
-### 2.5. INSPECTION ON VPN ZONES
-### FORTIGATE_HEADQUARTER
+### 2.5. INSPECTION OF VPN ZONES
+#### FORTIGATE_HEADQUARTER
 ![alt text](image-15.png)
 #### FORTIGATE_BRANCH10
 ![alt text](image-14.png)
 
-**Problem found**: The  zone on both devices wasn't mapping to any interface.
+**Problem found:** The VPN zone on both devices had no member interface.
 
 ## 3. SOLUTION
-The solution was to set the correct configuration on both VPN zone interfaces
+The IPsec tunnel interface was added as a member of the VPN zone on both devices.
 
 #### FORTIGATE_HEADQUARTER
 ![alt text](image-16.png)
@@ -75,7 +78,7 @@ The solution was to set the correct configuration on both VPN zone interfaces
 ![alt text](image-17.png)
 
 ## 4. VERIFICATION
-VPN tunnel was brought up on both devices
+The VPN tunnel came up on both devices.
 
 #### FORTIGATE_HEADQUARTER
 ![alt text](image-18.png)
@@ -83,7 +86,7 @@ VPN tunnel was brought up on both devices
 #### FORTIGATE_BRANCH10
 ![alt text](image-19.png)
 
-And end hosts on each LAN were able to ping each other
+End hosts on both LANs could ping each other.
 
 #### Linux_desktop (172.16.128.50/28)
 ![alt text](image-20.png)
@@ -101,4 +104,6 @@ VPC> ping 172.16.128.50
 ```
 ## 5. ROOT CAUSE AND TECHNICAL ASSESSMENT
 
-T
+The VPN zone referenced by the firewall policies had no member interface on either FortiGate. As a result, the policies did not apply to the IPsec tunnel interface. FortiOS generally does not negotiate a route-based tunnel unless a firewall policy references its interface, directly or through a zone, so the tunnel stayed down even though the key and address objects were correct. Adding the tunnel interface to the zone linked the policies to the tunnel and restored connectivity.
+
+**Recommendation:** When deploying a VPN, confirm that each zone contains the expected interface before testing.
